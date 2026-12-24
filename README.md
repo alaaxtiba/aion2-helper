@@ -1,21 +1,24 @@
 # Aion2 Helper
 
-مساعد يعرض على الشاشة نصائح العتاد وتنبيهات الزعماء في Aion2.
+Shows gear advice and boss alerts on screen while you play Aion2.
 
-**التنزيل:** [Aion2Helper.exe](https://github.com/alaaxtiba/aion2-helper/raw/download/Aion2Helper.exe)
+**Download:** [Aion2Helper.exe](https://github.com/alaaxtiba/aion2-helper/raw/download/Aion2Helper.exe)
 
-**البداية:** شغّل Aion2Helper.exe، واختر الكلاس (Chanter أو Sorcerer).
-ضع البرنامج في مجلد عادي، مثل مجلد على سطح المكتب، لا داخل Program Files.
+**Start:** run Aion2Helper.exe and choose your class (Chanter or Sorcerer).
+Keep it in a normal folder, such as one on the desktop, not in Program Files.
 
-- شغّل اللعبة بوضع Borderless أو Windowed وباللغة الإنجليزية.
-- افتح أي قطعة عتاد لتظهر النصيحة بجانبها.
-- لتغيير مكان النصائح: اضغط «غيّر مكان النصائح»، واسحب كل لوحة إلى مكانها، ثم «احفظ المكان». الحجم من خانة «حجم النصائح».
-- Ctrl+F8 يقرأ الشاشة فوراً.
-- Ctrl+F9 يحفظ صورة وملف نص في مجلد reports إن كانت القراءة خاطئة. هو لا يصلح القراءة بنفسه.
+- Run the game in English, in Borderless or Windowed mode.
+- Open any gear piece and the advice appears beside it.
+- Boss alerts: SOON shortly before a mechanic, NOW when it starts. In between, a small panel shows what comes next.
+- Rest the mouse on a panel to see more. It shrinks again when the mouse leaves.
+- Under "Look": size, animation, how long gear advice stays, and "Move" to drag the panels into place.
+- Ctrl+F8 reads the screen now.
+- Ctrl+F9 saves a picture and a text file in the "reports" folder if something was read wrong. It does not fix the reading by itself.
 
-التحديث: يبحث البرنامج عن نسخة جديدة على GitHub كل نصف ساعة ويثبّتها وحده، حين لا تكون اللعبة أمامك. إعداداتك تبقى.
-البرنامج يقرأ صورة الشاشة فقط ولا يلمس اللعبة. يتصل بالإنترنت لجلب التحديث فقط، ولا يرسل صورك أو بياناتك.
+Updates: every half hour, while the game is not in front, the app looks for a new version on GitHub and installs it. Your settings stay.
+The app only reads the picture on the screen and never touches the game. It goes online only to fetch updates. It does not send your pictures or data anywhere.
+It keeps a list of boss alerts and boss lines in `reports\fights.txt` on your computer, to find out why an alert came at the wrong time.
 
-تنبيه: البرنامج غير رسمي. قوانين NCSOFT تمنع البرامج الخارجية، وقد تعاقب بالحظر، فاستخدامه على مسؤوليتك.
+Warning: this app is unofficial. NCSOFT's rules forbid outside programs and can lead to a ban. Use it at your own risk.
 
-الخط: IBM Plex Sans Arabic، برخصة SIL Open Font License (الملف OFL.txt).
+Font: IBM Plex Sans Arabic, under the SIL Open Font License (OFL.txt).
