@@ -10,7 +10,7 @@ Keep it in a normal folder, such as one on the desktop, not in Program Files.
 - Run the game in English, in Borderless or Windowed mode.
 - Open any gear piece and the advice appears beside it.
 - Boss alerts: SOON shortly before a mechanic, NOW when it starts. In between, a small panel shows what comes next.
-- Rest the mouse on a panel to see more. It shrinks again when the mouse leaves.
+- Click a panel with an arrow button to open it. Click again to close it.
 - Under "Look": size, animation, how long gear advice stays, and "Move" to drag the panels into place.
 - Ctrl+F8 reads the screen now.
 - Ctrl+F9 saves a picture and a text file in the "reports" folder if something was read wrong. It does not fix the reading by itself.
