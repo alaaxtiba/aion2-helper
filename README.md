@@ -2,7 +2,7 @@
 
 مساعد يعرض على الشاشة نصائح العتاد وتنبيهات الزعماء في Aion2.
 
-**التنزيل:** [Aion2Helper.exe](https://github.com/alaaxtiba/aion2-helper/releases/latest/download/Aion2Helper.exe)
+**التنزيل:** [Aion2Helper.exe](https://github.com/alaaxtiba/aion2-helper/raw/download/Aion2Helper.exe)
 
 **البداية:** شغّل Aion2Helper.exe، واختر الكلاس (Chanter أو Sorcerer).
 ضع البرنامج في مجلد عادي، مثل مجلد على سطح المكتب، لا داخل Program Files.
