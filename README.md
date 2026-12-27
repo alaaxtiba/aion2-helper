@@ -12,6 +12,7 @@ Keep it in a normal folder, such as one on the desktop, not in Program Files.
 - Boss alerts: SOON shortly before a mechanic, NOW when it starts. In between, a small panel shows what comes next.
 - Click a panel with an arrow button to open it. Click again to close it.
 - Opened gear advice shows, for each suggested stat, about how much Combat Power it gives and its chance to roll. The order of the advice goes by damage, not Combat Power.
+- Advice closes by itself about a second after you leave the gear or Arcana window. While the window is open, it stays for the time chosen under "Look".
 - Under "Look": size, animation, how long gear advice stays, and "Move" to drag the panels into place.
 - Ctrl+F8 reads the screen now.
 - Ctrl+F9 saves a picture and a text file in the "reports" folder if something was read wrong. It does not fix the reading by itself.
