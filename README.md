@@ -4,7 +4,7 @@ Shows gear, Arcana, skill, Daevanion and pet advice and boss alerts on screen wh
 
 **Download:** [Aion2Helper.exe](https://github.com/alaaxtiba/aion2-helper/raw/download/Aion2Helper.exe)
 
-**Start:** run Aion2Helper.exe and choose your class (Chanter, Cleric, Ranger or Sorcerer).
+**Start:** run Aion2Helper.exe and choose your class (Chanter, Cleric, Ranger, Sorcerer or Spiritmaster).
 All advice is for damage against bosses.
 Keep it in a normal folder, such as one on the desktop, not in Program Files.
 
