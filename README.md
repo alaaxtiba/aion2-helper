@@ -28,7 +28,7 @@ Keep it in a normal folder, such as one on the desktop, not in Program Files.
 - Ctrl+F9 saves a picture and a text file in the "reports" folder if something was read wrong. It does not fix the reading by itself.
 
 Updates: every half hour, while the game is not in front, the app looks for a new version on GitHub and installs it. Your settings stay.
-The app only reads the picture of the game and never touches the game. It goes online only to fetch updates. It does not send your pictures or data anywhere.
+The app only reads the picture of the game and never touches the game. It goes online only to fetch updates. GitHub counts how often each version is downloaded. It does not send your pictures or data anywhere.
 It keeps a list of boss alerts and boss lines in `reports\fights.txt` on your computer, to find out why an alert came at the wrong time.
 
 Warning: this app is unofficial. NCSOFT's rules forbid outside programs and can lead to a ban. Use it at your own risk.
